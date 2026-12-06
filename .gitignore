@@ -4,7 +4,9 @@
 *.cmo
 *.o
 *.out
-*.out
-*.out
-*.out
 
+
+
+# Added by cargo
+
+/target
